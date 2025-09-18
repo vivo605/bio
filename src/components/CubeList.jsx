@@ -6,29 +6,42 @@ const CubeList = () => {
   return (
     <div className={styles.container}>
       <div className={styles.cubeList}>
-        {/* Одиночный куб */}
-        <Cube
-          content={cubes[0].content}
-          sizeClass={cubes[0].sizeClass}
-          isRight={cubes[0].isRight}
-          ariaLabel={cubes[0].ariaLabel}
-        />
-        
-        {/* Два куба в flex-обертке */}
-        <div className={styles.flexWrapper}>
-          <div className={styles.wrapperLabel}>Я в div с display: flex</div>
+        <a href='/'> {/* Ссылка на home page */}
+          <Cube
+            content={cubes[0].content}
+            sizeClass={cubes[0].sizeClass}
+            isRight={cubes[0].isRight}
+            ariaLabel={cubes[0].ariaLabel}
+          />
+        </a>
+
+        <a href='https://t.me/Mz0lf'>
           <Cube
             content={cubes[1].content}
             sizeClass={cubes[1].sizeClass}
             isRight={cubes[1].isRight}
             ariaLabel={cubes[1].ariaLabel}
           />
-          <Cube
-            content={cubes[2].content}
-            sizeClass={cubes[2].sizeClass}
-            isRight={cubes[2].isRight}
-            ariaLabel={cubes[2].ariaLabel}
-          />
+        </a>
+        
+        <div className={styles.flexWrapper}>
+          <a href='https://github.com/vivo605'>
+            <Cube
+              content={cubes[2].content}
+              sizeClass={cubes[2].sizeClass}
+              isRight={cubes[2].isRight}
+              ariaLabel={cubes[2].ariaLabel}
+            />
+          </a>
+          
+          <a href='https://steamcommunity.com/id/Windprton/'>
+            <Cube
+              content={cubes[3].content}
+              sizeClass={cubes[3].sizeClass}
+              isRight={cubes[3].isRight}
+              ariaLabel={cubes[3].ariaLabel}
+            />
+          </a>
         </div>
       </div>
     </div>
